@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXTH (ラグス) 公式サイト - 和風モダンパターン</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', 'Times New Roman', 'Hiragino Mincho ProN', 'MS Mincho', serif;
+            background-color: #faf8f5; /* 温かみのある高級和紙のようなオフホワイト */
+            color: #1a1a1a;
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* 読みやすさのための共通設定（高齢者配慮：大きめフォント、落ち着いた色合い） */
+        h1, h2, h3 {
+            color: #0b1d3a; /* 深みのある紺（藍色） */
+            font-weight: bold;
+        }
+        p, li {
+            font-size: 13pt;
+            color: #2a2a2a;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* ヒーローセクション */
+        .hero {
+            background-color: #0b1d3a; /* 藍色 */
+            border-bottom: 4px solid #b89c5a; /* 落ち着いた金箔のようなゴールド */
+            padding: 90px 20px;
+            text-align: center;
+            color: #ffffff;
+        }
+        .hero-tag {
+            font-size: 13pt;
+            color: #b89c5a;
+            letter-spacing: 0.1em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .hero h1 {
+            font-size: 25pt;
+            margin: 10px 0 20px 0;
+            line-height: 1.5;
+            color: #ffffff;
+        }
+        .hero p {
+            font-size: 13pt;
+            max-width: 720px;
+            margin: 0 auto;
+            color: #f0f0f0;
+        }
+
+        /* 章タイトル */
+        .section-title {
+            font-size: 21pt;
+            border-bottom: 2px solid #0b1d3a;
+            padding-bottom: 8px;
+            margin-top: 60px;
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+
+        /* ストーリーセクション */
+        .story-section {
+            margin-top: 30px;
+        }
+        .story-card {
+            background-color: #ffffff;
+            border-left: 5px solid #b89c5a;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .story-card span {
+            font-size: 11pt;
+            color: #b89c5a;
+            font-weight: bold;
+            display: block;
+        }
+        .story-card h3 {
+            font-size: 15pt;
+            margin: 5px 0 12px 0;
+        }
+
+        /* テーブル */
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .spec-table th, .spec-table td {
+            border: 1px solid #e0dcd5;
+            padding: 20px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .spec-table th {
+            background-color: #f0ede6;
+            color: #0b1d3a;
+            font-size: 13pt;
+            width: 30%;
+        }
+        .spec-table td {
+            font-size: 12pt;
+        }
+
+        /* 映像連携 */
+        .video-box {
+            background-color: #f0ede6;
+            border: 1px solid #0b1d3a;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        /* 誂えの流れ */
+        .flow-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border: 1px solid #e0dcd5;
+        }
+        .flow-step {
+            margin-bottom: 25px;
+            border-bottom: 1px dashed #e0dcd5;
+            padding-bottom: 20px;
+        }
+        .flow-step:last-child {
+            margin-bottom: 0;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .flow-label {
+            font-size: 12pt;
+            color: #ffffff;
+            background-color: #0b1d3a;
+            padding: 3px 12px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .flow-step h4 {
+            font-size: 14pt;
+            margin: 0 0 10px 0;
+        }
+
+        /* ボタン */
+        .cta-wrap {
+            text-align: center;
+            margin: 60px 0;
+        }
+        .btn-japanese {
+            display: inline-block;
+            background-color: #0b1d3a;
+            color: #ffffff;
+            font-size: 15pt;
+            font-weight: bold;
+            padding: 22px 50px;
+            text-decoration: none;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px 10px rgba(11, 29, 58, 0.2);
+        }
+        .btn-japanese:hover {
+            background-color: #15315e;
+        }
+
+        footer {
+            background-color: #0b1d3a;
+            color: #ffffff;
+            text-align: center;
+            padding: 35px;
+            font-size: 11pt;
+            border-top: 3px solid #b89c5a;
+        }
+        footer p {
+            color: #d0d0d0;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヒーローセクション -->
+    <div class="hero">
+        <span class="hero-tag">伊太利の美意識と 日本の養生が織りなす極上の足元</span>
+        <h1>足元に、涼風がそよぐ。<br>一生物の誂え靴「LUXTH（ラグス）」</h1>
+        <p>ランボルギーニ一族のDNAを持つ名門と、20年にわたり皆様の歩みを支えてきた福祉の知恵が、静かに響き合いました。</p>
+    </div>
+
+    <div class="container">
+        
+        <!-- コンセプト -->
+        <h2 class="section-title">趣意（コンセプト）</h2>
+        <p style="font-size: 14pt; line-height: 1.9;">
+            どれほど素晴らしい意匠を纏っていても、歩む自由を損なってしまっては、本当の豊かさとは言えません。<br><br>
+            <strong>「風そよぐ富裕層の足元」</strong>をテーマに掲げるLUXTHは、凛とした日本独自の美意識に、身体を芯から支える最新の科学を忍ばせました。まるで畳の上を素足で歩んでいるかのような心地よさと、周囲を魅了する洗練を、あなたの日々へお届けいたします。
+        </p>
+
+        <!-- ストーリー -->
+        <h2 class="section-title">LUXTH 誕生の道程</h2>
+        <div class="story-section">
+            <div class="story-card">
+                <span>其の一：予期せぬ遭遇</span>
+                <h3>美しき衣服と、伴わない足元</h3>
+                <p>ランボルギーニの情熱を受け継ぐファビオ氏が街を歩いていた際、美しく仕立ての良い服を纏いながらも、靴が合わずに足元をとられ、転倒してしまったご高齢の紳士に出会いました。</p>
+            </div>
+            <div class="story-card">
+                <span>其の二：真の価値の発見</span>
+                <h3>身体を支えてこそ、本物の美である</h3>
+                <p>「どんなに高名な意匠であっても、健やかに歩むという機能がなければ、道具としての真の価値はない」と痛感。美と機能が完全に調和したフットウェアの青写真を描き始めます。</p>
+            </div>
+            <div class="story-card">
+                <span>其 三：志の共鳴</span>
+                <h3>日本が培った「予防介護」の智慧</h3>
+                <p>来日したファビオ氏は、20年以上福祉の現場で「健やかに歩むための身体づくり」を提唱してきたアスモ社・花堂の思想に巡り合います。歩くことで人生を輝かせるという強い信念に、両者は深く共鳴しました。</p>
+            </div>
+            <div class="story-card">
+                <span>其の四：結実</span>
+                <h3>お出かけしたくなる、一生物の誂え靴</h3>
+                <p>こうして、イタリアの洗練と日本の健康への真心が結ばれました。一歩踏み出すたびに、背筋が伸び、心まで晴れやかになる。日本の富裕層へ贈る、最高の歩行体験がここに完成しました。</p>
+            </div>
+        </div>
+
+        <!-- 映像連携 -->
+        <div class="video-box">
+            <div style="font-size: 14pt; font-weight: bold; color: #0b1d3a; margin-bottom: 10px;">【映像連携窓口：インソールの体幹検証動画】</div>
+            <p style="margin: 0; font-size: 11pt; color: #555;">※歩行時の体幹バランスの安定や、足腰の負担軽減を可視化した実証映像をここに配置いたします。</p>
+        </div>
+
+        <!-- 機能説明 -->
+        <h2 class="section-title">健やかさを支える三つのこだわり</h2>
+        <table class="spec-table">
+            <tr>
+                <th>一、専用の誂えインソール</th>
+                <td>
+                    <strong>芯を整え、凛と歩む。</strong><br>
+                    お客様一人ひとりの足型を正確に計測して作る専用インソール。足底の筋肉を優しく刺激して指先のグリップ力を高め、足・腰・膝への負担を驚くほど和らげます。
+                </td>
+            </tr>
+            <tr>
+                <th>二、最高級の天然皮革</th>
+                <td>
+                    <strong>息をのむ美しさと、軽やかさ。</strong><br>
+                    高級車のシートに用いられる最高品質の天然皮革を採用。極上の耐久性を保ちながら、数ミリ単位でフォルムを削り込み、驚くほどの軽量化を成し遂げました。
+                </td>
+            </tr>
+            <tr>
+                <th>三、特殊樹脂のクッション底</th>
+                <td>
+                    <strong>畳の上を歩むような安心感。</strong><br>
+                    衝撃を瞬時に吸収する特殊な樹脂製ソールを開発。アスファルトの硬さを忘れさせ、関節への負荷を最大限に抑えた柔らかな歩行感を実現しました。
+                </td>
+            </tr>
+        </table>
+
+        <!-- ご利用の流れ -->
+        <h2 class="section-title">お誂え（ご購入）の流れ</h2>
+        <div class="flow-container">
+            <div class="flow-step">
+                <span class="flow-label">第一歩</span>
+                <h4>ご相談・ご予約</h4>
+                <p>本ウェブサイト、またはお電話にて、フィッティング（採寸）のご予約を承ります。</p>
+            </div>
+            <div class="flow-step">
+                <span class="flow-label">第二歩</span>
+                <h4>白金ショールームでの対面測定</h4>
+                <p>東京・白金にある静謐なショールームへご招待いたします。お客様の足型と歩行バランスを精密に測定いたします。</p>
+            </div>
+            <div class="flow-step">
+                <span class="flow-label">第三歩</span>
+                <h4>職人による丹念な仕立て</h4>
+                <p>測定データに基づき、お客様のためだけにインソールと靴本体を、職人が手作業で仕立て上げます。</p>
+            </div>
+            <div class="flow-step">
+                <span class="flow-label">第四歩</span>
+                <h4>ご自宅へのお届け</h4>
+                <p>約2〜3ヶ月の期間をいただき、専用の美しい化粧箱にお納めして、大切にお手元へお届けいたします。</p>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="cta-wrap">
+            <a href="#contact" class="btn-japanese">白金ショールームでのフィッティングを予約する</a>
+            <p style="font-size: 11pt; color: #666; margin-top: 15px;">※お電話でのご相談・お申し込みも喜んで承ります。完全予約制の空間で、ゆったりとお選びいただけます。</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>©2026 LUXTH - Produced by asumo Inc. & FL FORISERIE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
